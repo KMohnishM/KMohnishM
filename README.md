@@ -1,268 +1,77 @@
-# Hi, I'm Mohnish Mythreya 👋
-
-<h3 align="center">
-  Full-Stack Developer • DevOps Engineer • AI Systems Builder
-</h3>
+<h1 align="center">Hi, I'm Mohnish</h1>
 
 <p align="center">
-  Building Adaptive AI Systems, Real-Time Infrastructure, and Developer Tooling.
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Full-Stack+Developer+%7C+AI+Systems;Google+Summer+of+Code+2026+%40+Debezium;Building+PyDebeziumAI%3A+Real-Time+CDC+for+LLMs;Incoming+Full+Stack+Analyst+%40+MUFG" alt="Typing SVG" />
+  </a>
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=KMohnishM&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
 </p>
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1000&color=36BCF7&center=true&vCenter=true&width=900&lines=AI+Systems+Engineer+%7C+Infrastructure+Builder;Google+Summer+of+Code+2026+%40+Debezium;Building+PyDebeziumAI+for+Real-Time+LLM+Context+Sync;Adaptive+Learning+%7C+CDC+Pipelines+%7C+Developer+Tooling;Distributed+Systems+%7C+Observability+%7C+AI+Workflows" alt="Typing SVG" />
-  </a>
-</p>
+Final-year CSE at VIT Chennai (CGPA 9.28)
 
+I build real-time data pipelines, AI infrastructure, and the full-stack apps around them. Most recently, I spent Google Summer of Code 2026 building **PyDebeziumAI**, which keeps LLM applications in sync with live database changes.
 
+## Open Source
 
-##  About Me
+### Debezium
 
-I’m a **4th year Computer Science student at VIT Chennai (CGPA: 9.28)** focused on building:
+![PRs authored](https://img.shields.io/github/issues-search?query=org%3Adebezium%20is%3Apr%20author%3AKMohnishM&label=PRs%20authored&color=BD282E&style=flat-square) ![merged](https://img.shields.io/github/issues-search?query=org%3Adebezium%20is%3Apr%20author%3AKMohnishM%20is%3Amerged&label=merged&color=BD282E&style=flat-square)
 
-* Adaptive AI systems
-* Real-time event-driven architectures
-* AI infrastructure & developer tooling
-* Intelligent learning workflows
-* Observability-first distributed systems
+Debezium is the open-source change data capture platform used to stream database changes into other systems. During Google Summer of Code 2026 I built PyDebeziumAI, a library that streams those changes into LangChain and LangGraph applications and keeps vector stores like ChromaDB, PGVector, and Milvus in sync with the source data.
 
-Currently:
+Beyond the AI library, I've contributed to the core connectors, including GTID handling for the MySQL connector during recovery and missing-field validation in the MongoDB EventRouter. I've also written 39 end-to-end test suites for Debezium's example projects, built a snapshot progress indicator and the Smart Editor in the Platform UI, and added OpenTelemetry metrics support to the Platform and the Kubernetes Operator.
 
-* 🌟 **Google Summer of Code 2026 @ Debezium**
-* 🌐 Working across full-stack systems, cloud infrastructure, and AI-driven workflows
-* 🔧 Building **PyDebeziumAI** - a real-time CDC integration layer for LangChain & LangGraph
-* 🧠 Exploring semantic synchronization pipelines, vector infrastructure, and AI orchestration systems
-* 👨‍💻 Development Lead at **CYSCOM VIT Chennai**
+### Filament
 
-I enjoy designing systems where:
+![PRs authored](https://img.shields.io/github/issues-search?query=repo%3Agalaxy-io/filament%20is%3Apr%20author%3AKMohnishM&label=PRs%20authored&color=6E56CF&style=flat-square) ![merged](https://img.shields.io/github/issues-search?query=repo%3Agalaxy-io/filament%20is%3Apr%20author%3AKMohnishM%20is%3Amerged&label=merged&color=6E56CF&style=flat-square)
 
-> data changes in real-time, systems remain observable, and AI workflows stay continuously adaptive.
+Filament is a Go engine for data replication with checkpointing, batching, and integrity events. I've added source connectors for GitLab, Typeform, and Zendesk, along with a basename filter for its HTTP template parser. Connectors for Sentry, Calendly, and Google Search Console, plus a prototype vector-store sink, are currently in review.
 
+### OpenROAD
 
+![merged PRs](https://img.shields.io/github/issues-search?query=repo%3AThe-OpenROAD-Project/OpenROAD%20is%3Apr%20author%3AKMohnishM%20is%3Amerged&label=merged%20PRs&color=0B7285&style=flat-square)
 
-##  Current Engineering Explorers
+OpenROAD is an open-source toolchain that takes chip designs from RTL to final layout. I fixed clock signal propagation in dbSta, its static timing analysis module, and added 3D block-vector coordinate validation to odb, its design database. Both fixes are merged into the main toolchain.
 
-```text
-• Full-Stack Application Development
-• DevOps & Cloud Infrastructure
-• AI Infrastructure & LLM Systems
-• Change Data Capture (CDC)
-• Event-Driven Architectures
-• LangChain & LangGraph Workflows
-• Distributed Systems & Observability
-• Semantic Synchronization Pipelines
-• Adaptive Learning Systems
-• Real-Time Monitoring Systems
-```
-
-
-
-##  Tech Stack
-
-### Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,sql" />
-</p>
-
-### Frameworks & AI
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,django,flask,fastapi,tailwind" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/LangChain-000000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LangGraph-1E1E1E?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RAG%20Pipelines-4B8BBE?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/OpenRouter-412991?style=for-the-badge" />
-</p>
-
-### DevOps • Cloud • Infra
-
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,redis,aws,git,github,gitlab,postgres,mongodb" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
-  <img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Debezium-BD282E?style=for-the-badge" />
-</p>
-
-
-
-## 🌟 Featured Projects
-
-### 🔄 PyDebeziumAI *(GSoC 2026)*
-
-> Real-time CDC integration for LangChain & LangGraph using Debezium.
-
-* Semantic synchronization pipeline for vector databases
-* CDC → LangChain document transformation
-* Real-time vector store synchronization
-* Event-driven AI infrastructure
-* Multi-backend vector support
-
-**Tech:** Debezium • CDC • LangChain • LangGraph • Vector DBs • Pydantic
-
-
-
-### 🧠 HintGen
-
-> Context-aware LLM hint generation system for coding platforms.
-
-* Personalized hint generation from user attempts
-* Multi-stage evaluation + scoring pipeline
-* Context retrieval using RAG pipelines
-* Optimized semantic context handling
-
-🔗 Repo: [https://github.com/KMohnishM/Hint_Generation](https://github.com/KMohnishM/Hint_Generation)
-
-
-
-### 📚 SALS — Smart Adaptive Learning System
-
-> AI-powered adaptive learning workflow with personalized topic analysis.
-
-* Diagnostic quiz generation
-* Weak-topic identification
-* Dynamic learning path generation
-* AI-assisted educational workflows
-
-🔗 Repo: [https://github.com/KMohnishM/SALS](https://github.com/KMohnishM/SALS)
-
-
-
-### 🏥 IoT Healthcare Monitoring System
-
-> Real-time patient monitoring using observability-driven microservices.
-
-* MQTT-based event pipeline
-* Prometheus + Grafana monitoring
-* Isolation Forest anomaly detection
-* JWT & TLS-based secure architecture
-
-🔗 Repo: [https://github.com/KMohnishM/Iot_new](https://github.com/KMohnishM/Iot_new)
-
-
-
-### ☁️ AWS Cloud Infrastructure
-
-> Cloud deployment workflows and scalable infrastructure experiments.
-
-🔗 Repo: [https://github.com/KMohnishM/AWS_Cloud](https://github.com/KMohnishM/AWS_Cloud)
-
-
-
-### 🧠 LearnSQL.ai
-
-> Interactive AI-assisted SQL learning platform.
-
-🔗 Repo: [https://github.com/KMohnishM/LearnSQL.ai](https://github.com/KMohnishM/LearnSQL.ai)
-
-
-
-## 🌍 Open Source Contributions
-
-###  Debezium Ecosystem
-
-Contributing across:
-
-* Debezium Core
-* Debezium Server
-* Debezium Examples
-* MongoDB Connector Workflows
-* CDC Event Handling & Schema Logic
-
-#### Contributions Include:
-
-* MongoDB sink event handling
-* Schema inconsistency fixes
-* CDC event routing improvements
-* Documentation enhancements
-* Testing & reusable infrastructure
-
-🔗 Debezium Contributions:
-
-* [https://github.com/debezium/debezium/pulls?q=author:KMohnishM](https://github.com/debezium/debezium/pulls?q=author:KMohnishM)
-* [https://github.com/debezium/debezium-server/pulls?q=author:KMohnishM](https://github.com/debezium/debezium-server/pulls?q=author:KMohnishM)
-* [https://github.com/debezium/debezium-examples/pulls?q=author:KMohnishM](https://github.com/debezium/debezium-examples/pulls?q=author:KMohnishM)
-
-
-
-##  GitHub Analytics
+## Tech Stack
 
 <p align="center">
-  <img height="170em"
-       src="https://raw.githubusercontent.com/KMohnishM/KMohnishM/main/github-readme-stats.svg" />
+  <img src="https://skillicons.dev/icons?i=python,java,go,ts,react,nextjs,fastapi,django,nodejs,postgres,mongodb,redis,kafka,docker,kubernetes,aws,prometheus,grafana&perline=6" alt="Tech stack" />
+</p>
 
-  <img height="170em"
-       src="https://raw.githubusercontent.com/KMohnishM/KMohnishM/main/github-readme-langs.svg" />
+## GitHub Stats
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/KMohnishM/KMohnishM/main/profile-summary-card-output/tokyonight/0-profile-details.svg" width="95%" />
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/KMohnishM/KMohnishM/main/profile-summary-card-output/tokyonight/3-stats.svg" height="170" />
+  <img src="https://raw.githubusercontent.com/KMohnishM/KMohnishM/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" height="170" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=KMohnishM&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/KMohnishM/KMohnishM/main/github-streak.svg" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KMohnishM/KMohnishM/output/github-snake-dark.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/KMohnishM/KMohnishM/output/github-snake.svg" />
+  </picture>
 </p>
 
-##  Contribution Activity
+## Highlights
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/KMohnishM/KMohnishM/main/metrics_renders/github-metrics-activity.svg" width="95%"/>
-</p>
+- Google Summer of Code 2026 contributor at Debezium
+- Member of the Debezium GitHub organization, the only GSoC 2026 contributor invited
+- Runner-Up, ILH Hackathon
+- Development Lead, CYSCOM VIT Chennai
+- 500+ LeetCode problems solved
 
+## Connect
 
-
-## 🐍 Contribution Snake
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="snake animation" />
-</p>
-
-
-##  Contribution Graph
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KMohnishM&theme=tokyonight" />
-</p>
-
-
-## 🏆 Achievements
-
-* 🌟 Google Summer of Code 2026 — Debezium
-* 👨‍💻 Development Lead - CYSCOM VIT Chennai
-* 🥈 Runner-Up - ILH Hackathon
-* 📚 300+ DSA problems solved on LeetCode
-* 🔓 Active Open Source Contributor to Debezium Ecosystem
-
-
-
-## 📬 Connect With Me
-
-<p align="center">
-  <a href="mailto:kmohnishm@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-
-  <a href="https://www.linkedin.com/in/mohnish-kodukulla-83b82a287/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-
-  <a href="https://github.com/KMohnishM">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-
-  <a href="https://kmohnishm.github.io">
-    <img src="https://img.shields.io/badge/Portfolio-FF7139?style=for-the-badge&logo=firefox-browser&logoColor=white" />
-  </a>
-</p>
-
-
-
-<p align="center">
-  <i>"Building systems that continuously learn, adapt, and stay observable in real time."</i>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohnish-kodukulla/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=flat&logo=googlechrome&logoColor=white)](https://kmm.is-a.dev/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:kmohnishm@gmail.com)
